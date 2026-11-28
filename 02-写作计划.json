@@ -5,7 +5,7 @@
   "totalChapters": 25,
   "minWordsPerChapter": 3000,
   "createdAt": "2026-11-28T18:00:00+08:00",
-  "updatedAt": "2026-11-28T18:57:32+08:00",
+  "updatedAt": "2026-11-28T20:23:03+08:00",
   "status": "completed",
   "writingMode": "serial",
   "chapters": [
@@ -14,13 +14,13 @@
       "title": "末法残库",
       "filePath": "第01章-末法残库.md",
       "status": "completed",
-      "wordCount": 3209,
+      "wordCount": 3402,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -28,13 +28,13 @@
       "title": "慢查询的十息",
       "filePath": "第02章-慢查询的十息.md",
       "status": "completed",
-      "wordCount": 4174,
+      "wordCount": 4242,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -42,13 +42,13 @@
       "title": "你这功法没加锁",
       "filePath": "第03章-你这功法没加锁.md",
       "status": "completed",
-      "wordCount": 3361,
+      "wordCount": 3391,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -56,13 +56,13 @@
       "title": "别人抢破头，库里标废弃",
       "filePath": "第04章-别人抢破头，库里标废弃.md",
       "status": "completed",
-      "wordCount": 4026,
+      "wordCount": 4068,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -70,13 +70,13 @@
       "title": "测灵极差？那是天道快崩了",
       "filePath": "第05章-测灵极差，那是天道快崩了.md",
       "status": "completed",
-      "wordCount": 5534,
+      "wordCount": 5538,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -84,13 +84,13 @@
       "title": "破败阵宗的聚灵死锁",
       "filePath": "第06章-破败阵宗的聚灵死锁.md",
       "status": "completed",
-      "wordCount": 4173,
+      "wordCount": 4217,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -98,13 +98,13 @@
       "title": "评定大比，一剑点爆",
       "filePath": "第07章-评定大比，一剑点爆.md",
       "status": "completed",
-      "wordCount": 4597,
+      "wordCount": 4618,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -112,13 +112,13 @@
       "title": "暗流初现与雪夜喂招",
       "filePath": "第08章-暗流初现与雪夜喂招.md",
       "status": "completed",
-      "wordCount": 4012,
+      "wordCount": 4030,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -126,13 +126,13 @@
       "title": "挂载点异常，太初剑墟",
       "filePath": "第09章-挂载点异常，太初剑墟.md",
       "status": "completed",
-      "wordCount": 3554,
+      "wordCount": 3602,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -140,13 +140,13 @@
       "title": "全表扫描的代价",
       "filePath": "第10章-全表扫描的代价.md",
       "status": "completed",
-      "wordCount": 3429,
+      "wordCount": 3526,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -154,13 +154,13 @@
       "title": "剑冢捡漏王",
       "filePath": "第11章-剑冢捡漏王.md",
       "status": "completed",
-      "wordCount": 3453,
+      "wordCount": 3469,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -168,13 +168,13 @@
       "title": "仙子，再顶三十息",
       "filePath": "第12章-仙子，再顶三十息.md",
       "status": "completed",
-      "wordCount": 3604,
+      "wordCount": 3659,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -182,13 +182,13 @@
       "title": "借刀反杀，陆天骄的噩梦",
       "filePath": "第13章-借刀反杀，陆天骄的噩梦.md",
       "status": "completed",
-      "wordCount": 4353,
+      "wordCount": 4345,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -196,13 +196,13 @@
       "title": "首次系统大升级",
       "filePath": "第14章-首次系统大升级.md",
       "status": "completed",
-      "wordCount": 3679,
+      "wordCount": 3706,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -210,13 +210,13 @@
       "title": "废弃机房与太初道碑",
       "filePath": "第15章-废弃机房与太初道碑.md",
       "status": "completed",
-      "wordCount": 3187,
+      "wordCount": 3199,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -224,13 +224,13 @@
       "title": "绝品筑基与灵脉全通",
       "filePath": "第16章-绝品筑基与灵脉全通.md",
       "status": "completed",
-      "wordCount": 3251,
+      "wordCount": 3268,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -238,13 +238,13 @@
       "title": "锁天钉降临",
       "filePath": "第17章-锁天钉降临.md",
       "status": "completed",
-      "wordCount": 3198,
+      "wordCount": 3212,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -252,13 +252,13 @@
       "title": "惨烈突围与崩溃残页",
       "filePath": "第18章-惨烈突围与崩溃残页.md",
       "status": "completed",
-      "wordCount": 3379,
+      "wordCount": 3400,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -266,13 +266,13 @@
       "title": "天机死守，全城绝望",
       "filePath": "第19章-天机死守，全城绝望.md",
       "status": "completed",
-      "wordCount": 3558,
+      "wordCount": 3627,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -280,13 +280,13 @@
       "title": "绝境读条",
       "filePath": "第20章-绝境读条.md",
       "status": "completed",
-      "wordCount": 3282,
+      "wordCount": 3283,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -294,13 +294,13 @@
       "title": "阴阳双极竟是Base64",
       "filePath": "第21章-阴阳双极竟是Base64.md",
       "status": "completed",
-      "wordCount": 3006,
+      "wordCount": 3025,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -308,13 +308,13 @@
       "title": "强杀进程，天道响应",
       "filePath": "第22章-强杀进程，天道响应.md",
       "status": "completed",
-      "wordCount": 3130,
+      "wordCount": 3166,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -322,13 +322,13 @@
       "title": "重启神阵，双剑斩伪神",
       "filePath": "第23章-重启神阵，双剑斩伪神.md",
       "status": "completed",
-      "wordCount": 3376,
+      "wordCount": 3450,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -336,13 +336,13 @@
       "title": "天机重振与暗金筑基",
       "filePath": "第24章-天机重振与暗金筑基.md",
       "status": "completed",
-      "wordCount": 4081,
+      "wordCount": 4087,
       "wordCountPass": true,
       "retryCount": 0,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     },
     {
@@ -350,13 +350,13 @@
       "title": "隐藏目录，谁在格式化世界",
       "filePath": "第25章-隐藏目录，谁在格式化世界.md",
       "status": "completed",
-      "wordCount": 3101,
+      "wordCount": 3124,
       "wordCountPass": true,
       "retryCount": 1,
       "validation": {
         "result": "pass",
         "issues": [],
-        "checkedAt": "2026-11-28T18:57:32+08:00"
+        "checkedAt": "2026-11-28T20:23:03+08:00"
       }
     }
   ]
